@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fr" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IP Fragrance</title>
+<meta name="claude:search" content="Site vitrine immersif pour la maison de parfum IP Fragrance. On fait défiler une histoire : flacon en 3D au bouchon noir et bague dorée dans une poussière d'or, manifeste qui s'illumine mot à mot, trois valeurs Niche, Intense, Accessible en défilement horizontal, la collection de cinq parfums (Rose Obscure, Folie Nocturne, Écrin de Vanille, Fruit Défendu, Ombre Dorée) et les liens Instagram. Fond blanc, touches crème et or, typographie serif élégante. Landing page de parfumerie de niche, site de marque luxe.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--cream:#f7f2e6;--ink:#1c1c1e;--mute:#6d685e;--gold:#b8893a;--gold-d:#7a561c;--line:rgba(184,137,58,.25);--gg:linear-gradient(100deg,#7a561c 0%,#b8893a 25%,#d8b765 42%,#a47528 60%,#7a561c 80%,#b8893a 100%)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}html.locked{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;line-height:1.05;margin:0}
+a{color:inherit}em{font-style:italic}
+.gold{background:var(--gg);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite}
+@keyframes sheen{to{background-position:-200% 0}}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 30px;border:1px solid var(--gold);border-radius:99px;background:rgba(255,255,255,.6);color:var(--gold-d);font:400 15px Jost,sans-serif;letter-spacing:.05em;cursor:pointer;text-decoration:none;transition:background .4s,color .4s,border-color .4s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.btn:hover,.btn:focus-visible{background:var(--ink);border-color:var(--ink);color:#fff;outline:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#gate{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 40%,#ffffff,#f1ebde 80%);display:grid;place-items:center;text-align:center;padding:20px;transition:opacity 1.4s ease,visibility 1.4s}
+#gate.out{opacity:0;visibility:hidden}
+.seal{width:min(220px,52vw);aspect-ratio:1;border-radius:50%;background:var(--cream);display:grid;place-content:center;justify-items:center;box-shadow:0 30px 80px rgba(122,86,28,.18);margin:0 auto 34px;position:relative}
+.seal b{font:400 clamp(60px,14vw,88px)/1 "Cormorant Garamond",serif}
+.seal small{font:400 clamp(9px,2vw,12px)/1 Cinzel,serif;letter-spacing:.42em;color:var(--gold-d);margin-top:6px;padding-left:.42em}
+.seal svg{position:absolute;inset:-16px;width:calc(100% + 32px);height:calc(100% + 32px);transform:rotate(-90deg)}
+#gate p{color:var(--mute);margin:0 0 24px;font-size:15px}
+#enter{opacity:.3;pointer-events:none}
+#enter.ready{opacity:1;pointer-events:auto}
+</style>
+<div id="gate" role="dialog" aria-label="Entrée du site">
+ <div>
+  <div class="seal"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="none" stroke="rgba(184,137,58,.2)" stroke-width=".5"/><circle id="ring" cx="50" cy="50" r="48" fill="none" stroke="#b8893a" stroke-width=".9" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6"/></svg><b class="gold">IP</b><small>FRAGRANCE</small></div>
+  <p><span id="pct">0</span> % · Maison de parfum</p>
+  <button class="btn" id="enter">Entrer dans l'univers</button>
+ </div>
+</div>
+
+<style>
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+.vig{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 50%,rgba(232,222,200,.45) 100%)}
+.grain{position:fixed;inset:-50%;z-index:70;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(5) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-6%,-2%)}80%{transform:translate(5%,4%)}}
+#prog{position:fixed;top:0;left:0;right:0;height:2px;z-index:55;background:var(--gg);transform-origin:0 50%;transform:scaleX(0)}
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:34px;padding:14px clamp(18px,4vw,48px);background:linear-gradient(rgba(255,255,255,.92),rgba(255,255,255,0))}
+nav .logo{font:400 30px/1 "Cormorant Garamond",serif;text-decoration:none;display:flex;align-items:baseline;gap:10px}
+nav .logo small{font:400 9px Cinzel,serif;letter-spacing:.38em;color:var(--gold-d)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0 0 0 auto;padding:0;font-size:14px;letter-spacing:.04em}
+nav ul a{text-decoration:none;color:var(--mute);transition:color .3s}
+nav ul a:hover{color:var(--gold-d)}
+@media(max-width:760px){nav ul{display:none}}
+main{position:relative;z-index:1}
+</style>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vig"></div>
+<div class="grain"></div>
+<div id="prog"></div>
+
+<nav>
+ <a class="logo" href="#hero"><span class="gold">IP</span><small>FRAGRANCE</small></a>
+ <ul>
+  <li><a href="#mani">L'histoire</a></li>
+  <li><a href="#piliers">La signature</a></li>
+  <li><a href="#collection">La collection</a></li>
+  <li><a href="#contact">Contact</a></li>
+ </ul>
+</nav>
+
+<main>
+
+<style>
+#hero{min-height:100svh;display:grid;align-items:center;position:relative;padding:110px 0 90px}
+.hero-in{width:100%}
+.kicker{color:var(--gold-d);font-size:14px;letter-spacing:.1em;margin:0 0 22px}
+#hero h1{font-size:clamp(54px,9.5vw,138px);max-width:9.5ch}
+.line{display:block;overflow:hidden;padding-bottom:.08em}
+.line>span{display:inline-block}
+.lead{max-width:34ch;color:var(--mute);font-size:18px;margin:26px 0 36px}
+.hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:12px;letter-spacing:.2em;color:var(--mute)}
+.hint i{width:1px;height:48px;background:linear-gradient(var(--gold),transparent);animation:drip 2.2s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media(max-width:800px){#hero{align-items:end;padding-bottom:110px}#hero h1{font-size:clamp(46px,13vw,80px)}}
+</style>
+<section id="hero" data-b="1.9,0,1.05|0,1.2,0.7">
+ <div class="wrap hero-in">
+  <p class="kicker" data-in>IP Fragrance · Maison de parfum</p>
+  <h1><span class="line"><span>Chaque parfum</span></span><span class="line"><span><em class="gold">mérite une trace.</em></span></span></h1>
+  <p class="lead" data-in>Niche, intense, accessible. Faites défiler, l'histoire commence ici.</p>
+  <a class="btn mag" href="#collection" data-in>Découvrir la collection</a>
+ </div>
+ <div class="hint" aria-hidden="true">DÉFILER<i></i></div>
+</section>
+
+<style>
+#mani{height:190vh;position:relative}
+.mani-in{position:sticky;top:0;min-height:100svh;display:grid;align-items:center}
+.mani{margin:0 0 0 auto;width:min(58%,640px);font:300 clamp(30px,4.2vw,58px)/1.18 "Cormorant Garamond",serif}
+.mani .w{opacity:.13;transition:opacity .2s}
+html.static .mani .w{opacity:1}
+@media(max-width:800px){.mani-in{align-items:end;padding-bottom:12vh}.mani{width:100%;font-size:clamp(28px,8vw,42px)}}
+</style>
+<section id="mani" data-b="-2,0,0.95|0,1.6,0.5">
+ <div class="wrap mani-in">
+  <p class="mani" id="maniText">Le vôtre mérite d'avoir une histoire. Une note qui reste dans la pièce après votre départ. Un sillage qu'on reconnaît avant même de vous voir. C'est ça, une trace.</p>
+ </div>
+</section>
+
+<style>
+#piliers{overflow:hidden;position:relative;background:var(--cream)}
+.track{display:flex;height:100svh;width:max-content;will-change:transform}
+.pan{width:min(82vw,920px);flex:none;display:flex;flex-direction:column;justify-content:center;padding:0 6vw;border-left:1px solid var(--line)}
+.pan.intro{width:min(74vw,780px);border:0}
+.pan h2{font-size:clamp(44px,6vw,86px)}
+.pan .num{font:400 15px Cinzel,serif;color:var(--gold-d);letter-spacing:.2em}
+.big{font:300 clamp(86px,17vw,250px)/.95 "Cormorant Garamond",serif;display:block;margin:10px 0 24px;padding-bottom:.05em}
+.pan p{max-width:32ch;color:var(--mute);font-size:19px;margin:0}
+@media(max-width:800px){.pan,.pan.intro{width:92vw}}
+html.static .track{flex-direction:column;height:auto;width:auto}
+html.static .pan{width:auto;min-height:60svh;border:0}
+</style>
+<section id="piliers" data-b="0,-4,0.8|0,-4,0.6">
+ <div class="track" id="track">
+  <div class="pan intro"><h2>Trois mots.<br><em class="gold">Une signature.</em></h2></div>
+  <div class="pan"><span class="num">I</span><span class="big gold">Niche</span><p>Loin des parfums qu'on croise à chaque coin de rue. Des compositions pour ceux qui veulent sentir différent.</p></div>
+  <div class="pan"><span class="num">II</span><span class="big gold">Intense</span><p>Des jus qui ont du caractère et un sillage qui se remarque.</p></div>
+  <div class="pan"><span class="num">III</span><span class="big gold">Accessible</span><p>L'élégance d'un parfum de niche, sans le prix qui va d'habitude avec.</p></div>
+ </div>
+</section>
+
+<style>
+#collection{min-height:100svh;padding:140px 0;display:grid;align-items:center}
+.col-box{max-width:540px}
+#collection h2{font-size:clamp(42px,5.6vw,76px)}
+.col-sub{color:var(--mute);margin:14px 0 34px;font-size:18px}
+.pf{display:flex;align-items:center;gap:22px;width:100%;padding:14px 4px;background:none;border:0;border-top:1px solid var(--line);cursor:pointer;text-align:left;color:inherit;font:inherit}
+.pf:last-child{border-bottom:1px solid var(--line)}
+.pf h3{font-size:32px;transition:color .4s}
+.pf small{display:block;color:var(--mute);font-size:13px;letter-spacing:.06em}
+.pf.on h3{color:var(--gold-d)}
+.pf:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.mb{width:44px;flex:none;display:flex;flex-direction:column;align-items:center;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.pf.on .mb,.pf:hover .mb{transform:translateY(-5px)}
+.mb i{width:26px;height:22px;background:linear-gradient(90deg,#000,#3a3a3a 40%,#000);border-radius:3px 3px 1px 1px;border-bottom:3px solid #c9a24a}
+.mb b{width:44px;height:56px;border-radius:9px 9px 7px 7px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.6) 0 3px,rgba(0,0,0,.06) 3px 6px) bottom/100% 42% no-repeat,var(--c);border:1px solid rgba(0,0,0,.12);position:relative;display:block}
+.mb b::after{content:"IP";position:absolute;left:8px;right:8px;top:12px;height:28px;background:#fff;border:1px solid #ddd;font:500 10px "Cormorant Garamond",serif;display:grid;place-items:center;color:#333}
+@media(max-width:800px){
+ #collection{padding:110px 0}
+ #pfList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .pf,.pf:last-child{flex-direction:column;text-align:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:20px 8px;background:rgba(255,255,255,.75)}
+ .pf h3{font-size:26px}
+ .pf.on{border-color:var(--gold)}
+}
+</style>
+<section id="collection" data-b="2.1,0,1.05|0,-4,0.5">
+ <div class="wrap">
+  <div class="col-box">
+   <h2 data-rv>La <em class="gold">collection</em></h2>
+   <p class="col-sub" data-rv>Cinq eaux de parfum, cinq histoires. Choisissez un flacon pour le faire apparaître.</p>
+   <div id="pfList"></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#contact{min-height:100svh;display:grid;align-items:end;padding:0 0 12vh;text-align:center}
+#contact h2{font-size:clamp(50px,8vw,116px)}
+#contact p{color:var(--mute);max-width:40ch;margin:20px auto 34px;font-size:18px}
+.links{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.links .btn span{color:var(--mute);font-size:13px}
+.links .btn:hover span{color:#ccc}
+</style>
+<section id="contact" data-b="0,1,0.85|0,1.3,0.6">
+ <div class="wrap">
+  <h2 data-rv>Laissez <em class="gold">votre trace.</em></h2>
+  <p data-rv>Nouveautés, coulisses et infos : tout se passe sur Instagram.</p>
+  <div class="links">
+   <a class="btn mag" href="https://www.instagram.com/ip.fragrance_/" target="_blank" rel="noopener">@ip.fragrance_ <span>La maison</span></a>
+   <a class="btn mag" href="https://www.instagram.com/i.v.a.n.m.b/" target="_blank" rel="noopener">@i.v.a.n.m.b <span>Le créateur</span></a>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<style>
+footer{position:relative;z-index:2;background:var(--cream);border-top:1px solid var(--line);padding:70px 0 30px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;align-items:center}
+.fl{display:flex;gap:24px;align-items:center}
+.mini{width:92px;flex:none;aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(122,86,28,.12);display:grid;place-content:center;justify-items:center}
+.mini b{font:400 36px/1 "Cormorant Garamond",serif}
+.mini small{font:400 6.5px Cinzel,serif;letter-spacing:.32em;color:var(--gold-d);padding-left:.32em;margin-top:2px}
+.fl p{margin:0;color:var(--mute);font-size:15px}
+.fr{display:flex;flex-direction:column;gap:6px;text-align:right;font-size:15px}
+.fr a{text-decoration:none;color:var(--gold-d)}
+.fr a:hover{text-decoration:underline}
+.credit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:50px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.credit strong{font-weight:500}
+@media(max-width:600px){.fr{text-align:left}}
+</style>
+<footer>
+ <div class="wrap foot">
+  <div class="fl"><div class="mini"><b class="gold">IP</b><small>FRAGRANCE</small></div><p>Chaque parfum mérite une trace.<br>Le vôtre mérite d'avoir une histoire.</p></div>
+  <div class="fr">
+   <a href="https://www.instagram.com/ip.fragrance_/" target="_blank" rel="noopener">Instagram de la maison · @ip.fragrance_</a>
+   <a href="https://www.instagram.com/i.v.a.n.m.b/" target="_blank" rel="noopener">Instagram du créateur · @i.v.a.n.m.b</a>
+  </div>
+ </div>
+ <div class="wrap credit"><span>© 2026 IP Fragrance · Niche, intense, accessible</span><span>Site conçu et développé par <strong class="gold">Ranelle Mampouya</strong></span></div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const H=document.documentElement;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const touch=matchMedia('(pointer: coarse)').matches;
+let gl=null,lenis=null,started=false,lastSec=null,cur=0,auto=null;
+let mx=0,my=0;
+
+/* ---------- la collection ---------- */
+const PF=[
+ ['Rose','Obscure','#ecdfb4'],
+ ['Folie','Nocturne','#f0eAD2'],
+ ['Écrin de','Vanille','#e2c055'],
+ ['Fruit','Défendu','#eadaa4'],
+ ['Ombre','Dorée','#e4cf88']
+];
+$('#pfList').innerHTML=PF.map((p,i)=>`<button class="pf${i?'':' on'}" data-i="${i}" aria-pressed="${!i}"><span class="mb" style="--c:${p[2]}"><i></i><b></b></span><span><h3>${p[0]} ${p[1]}</h3><small>Eau de parfum</small></span></button>`).join('');
+function pick(i){
+ cur=i;
+ $$('.pf').forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-pressed',k===i)});
+ if(gl)gl.setPerfume(i);
+}
+$$('.pf').forEach(b=>b.addEventListener('click',()=>{clearInterval(auto);auto=null;pick(+b.dataset.i)}));
+function startAuto(){if(RM)return;auto=setInterval(()=>pick((cur+1)%PF.length),4500)}
+
+/* ---------- découpe du manifeste ---------- */
+const mani=$('#maniText');
+mani.innerHTML=mani.textContent.trim().split(/\s+/).map(w=>`<span class="w${/histoire|sillage|trace/i.test(w)?' gold':''}">${w}</span>`).join(' ');
+
+/* ---------- chargement ---------- */
+const pct=$('#pct'),ring=$('#ring');
+let shown=0,target=0;
+function tick(){
+ shown+=(target-shown)*.07;if(target-shown<.6)shown=target;
+ pct.textContent=Math.round(shown);
+ ring.style.strokeDashoffset=301.6*(1-shown/100);
+ if(shown<100)requestAnimationFrame(tick);else ready();
+}
+requestAnimationFrame(tick);
+const LIBS=[
+ 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js',
+ 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js',
+ 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js',
+ 'https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js'
+];
+const load=src=>new Promise(r=>{const s=document.createElement('script');s.src=src;s.onload=r;s.onerror=r;document.body.appendChild(s)});
+(async()=>{
+ for(let i=0;i<LIBS.length;i++){await load(LIBS[i]);target=Math.max(target,(i+1)/LIBS.length*90)}
+ try{await document.fonts.ready}catch(e){}
+ target=100;
+})();
+
+let isReady=false;
+function ready(){
+ if(isReady)return;isReady=true;
+ try{if(window.THREE)initGL()}catch(e){console.warn(e);$('#gl').style.display='none'}
+ try{initMotion()}catch(e){console.warn(e);H.classList.add('static')}
+ initBottleTargets();
+ initMagnet();
+ $('#enter').classList.add('ready');
+ $('#enter').focus({preventScroll:true});
+}
+$('#enter').addEventListener('click',()=>{
+ if(started)return;started=true;
+ $('#gate').classList.add('out');
+ H.classList.remove('locked');
+ if(lenis)lenis.start();
+ intro();startAuto();
+});
+
+/* ---------- 3D : le flacon de la collection ---------- */
+function initGL(){
+ const T=THREE,cv=$('#gl');
+ const r=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+ r.setPixelRatio(Math.min(devicePixelRatio,2));
+ r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.05;
+ const sc=new T.Scene(),cam=new T.PerspectiveCamera(35,1,.1,100);cam.position.set(0,0,8);
+
+ // studio clair avec des bandes sombres pour dessiner les arêtes du verre
+ const es=new T.Scene();es.background=new T.Color(.85,.84,.82);
+ const panel=(w,h,c,p)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c[0],c[1],c[2]),side:T.DoubleSide}));m.position.set(p[0],p[1],p[2]);m.lookAt(0,0,0);es.add(m)};
+ panel(7,2,[6,6,6],[0,6,2]);
+ panel(1.2,10,[.01,.01,.01],[-5,0,2.5]);
+ panel(1.2,10,[.01,.01,.01],[5,0,2.5]);
+ panel(1.6,10,[4,3.3,2],[-4,0,-3]);
+ panel(1.6,10,[3,2.3,1.2],[4,0,-3]);
+ panel(8,3,[.05,.05,.05],[0,-6,0]);
+ const pm=new T.PMREMGenerator(r);sc.environment=pm.fromScene(es,.03).texture;
+
+ const bottle=new T.Group(),inner=new T.Group();inner.position.y=-.42;bottle.add(inner);
+
+ // corps : verre arrondi, base cannelée comme les flacons IP
+ const prof=[[0,-.95],[.6,-.95],[.7,-.935],[.75,-.89],[.765,-.8],[.765,.7],[.75,.82],[.7,.9],[.55,.95],[.34,.975],[.25,.98]].map(p=>new T.Vector2(p[0],p[1]));
+ const rib=g=>{const a=g.attributes.position;for(let i=0;i<a.count;i++){const x=a.getX(i),y=a.getY(i),z=a.getZ(i),rad=Math.hypot(x,z);if(rad<.3)continue;
+   const th=Math.atan2(x,z),k=Math.min(1,Math.max(0,(.05-y)/.25));const f=1+.03*k*Math.abs(Math.cos(th*13));a.setX(i,x*f);a.setZ(i,z*f)}
+  g.computeVertexNormals();return g};
+ const body=new T.Mesh(rib(new T.LatheGeometry(prof,156)),new T.MeshPhysicalMaterial({color:0xffffff,roughness:.03,metalness:0,transparent:true,opacity:.3,clearcoat:1,clearcoatRoughness:.02,envMapIntensity:2.6,reflectivity:1,depthWrite:false}));
+ body.renderOrder=3;inner.add(body);
+ const lprof=[[0,-.86],[.62,-.86],[.67,-.82],[.68,-.75],[.68,.6],[0,.6]].map(p=>new T.Vector2(p[0],p[1]));
+ const liqMat=new T.MeshPhysicalMaterial({color:0xe4cf88,roughness:.15,metalness:0,transparent:true,opacity:.78,clearcoat:1,envMapIntensity:1.2});
+ const liquid=new T.Mesh(rib(new T.LatheGeometry(lprof,156)),liqMat);liquid.renderOrder=1;inner.add(liquid);
+
+ const gold=new T.MeshStandardMaterial({color:0xd6ad5c,metalness:1,roughness:.18,envMapIntensity:1.6});
+ const neck=new T.Mesh(new T.CylinderGeometry(.26,.28,.16,48),gold);neck.position.y=1.04;inner.add(neck);
+ const ringG=new T.Mesh(new T.CylinderGeometry(.53,.53,.1,96),gold);ringG.position.y=1.16;inner.add(ringG);
+ const cap=new T.Mesh(new T.CylinderGeometry(.5,.52,.78,96),new T.MeshPhysicalMaterial({color:0x0b0b0c,roughness:.22,metalness:.25,clearcoat:1,clearcoatRoughness:.08,envMapIntensity:1.3}));
+ cap.position.y=1.6;inner.add(cap);
+ const capTop=new T.Mesh(new T.TorusGeometry(.49,.02,12,96),new T.MeshPhysicalMaterial({color:0x1a1a1a,roughness:.3,clearcoat:1}));capTop.rotation.x=Math.PI/2;capTop.position.y=1.99;inner.add(capTop);
+
+ // étiquette blanche, comme sur les flacons
+ const lc=document.createElement('canvas');lc.width=512;lc.height=560;const x=lc.getContext('2d');
+ const tex=new T.CanvasTexture(lc);tex.encoding=T.sRGBEncoding;tex.anisotropy=r.capabilities.getMaxAnisotropy();
+ const spaced=(t,y,sp)=>{let w=0;for(const c of t)w+=x.measureText(c).width+sp;w-=sp;let cx=256-w/2;for(const c of t){x.fillText(c,cx,y);cx+=x.measureText(c).width+sp}};
+ function drawLabel(p){
+  x.textAlign='left';x.textBaseline='alphabetic';
+  x.fillStyle='#fbfaf7';x.fillRect(0,0,512,560);
+  x.strokeStyle='#cfcac0';x.lineWidth=3;x.strokeRect(22,22,468,516);
+  x.fillStyle='#2e2e2e';x.font='400 104px "Cormorant Garamond", Georgia, serif';spaced('IP',150,4);
+  x.font='400 17px Cinzel, Georgia, serif';spaced('FRAGRANCE',182,7);
+  x.font='400 62px "Cormorant Garamond", Georgia, serif';
+  spaced(p[0].toUpperCase(),302,3);spaced(p[1].toUpperCase(),370,3);
+  x.fillStyle='#55524b';x.font='400 17px Cinzel, Georgia, serif';spaced('EAU DE PARFUM',452,5);
+  tex.needsUpdate=true;
+ }
+ const L=1.3;
+ const label=new T.Mesh(new T.CylinderGeometry(.795,.795,1.02,64,1,true,-L/2,L),new T.MeshStandardMaterial({map:tex,roughness:.6,metalness:0}));
+ label.position.y=.02;label.renderOrder=2;inner.add(label);
+ sc.add(bottle);
+
+ // ombre douce sous le flacon
+ const shc=document.createElement('canvas');shc.width=shc.height=128;const sx=shc.getContext('2d');
+ const sg=sx.createRadialGradient(64,64,0,64,64,64);sg.addColorStop(0,'rgba(60,45,20,.35)');sg.addColorStop(1,'rgba(60,45,20,0)');sx.fillStyle=sg;sx.fillRect(0,0,128,128);
+ const shadow=new T.Mesh(new T.PlaneGeometry(2.6,.7),new T.MeshBasicMaterial({map:new T.CanvasTexture(shc),transparent:true,depthWrite:false}));
+ sc.add(shadow);
+
+ sc.add(new T.AmbientLight(0xffffff,.55));
+ const d=new T.DirectionalLight(0xfff3dc,1.1);d.position.set(3,4,5);sc.add(d);
+ const pl=new T.PointLight(0xe8c06a,1.4,12);pl.position.set(-3,-1,3);sc.add(pl);
+
+ // poussière d'or
+ const N=touch?600:1300,pos=new Float32Array(N*3),spd=new Float32Array(N),ph=new Float32Array(N);
+ for(let i=0;i<N;i++){pos[i*3]=(Math.random()-.5)*18;pos[i*3+1]=(Math.random()-.5)*11;pos[i*3+2]=(Math.random()-.5)*9-1;spd[i]=.002+Math.random()*.006;ph[i]=Math.random()*6.28}
+ const pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(pos,3));
+ const dc=document.createElement('canvas');dc.width=dc.height=64;const dx=dc.getContext('2d');
+ const rg=dx.createRadialGradient(32,32,0,32,32,32);rg.addColorStop(0,'rgba(196,150,62,1)');rg.addColorStop(.35,'rgba(201,162,74,.6)');rg.addColorStop(1,'rgba(201,162,74,0)');
+ dx.fillStyle=rg;dx.fillRect(0,0,64,64);
+ const pts=new T.Points(pg,new T.PointsMaterial({size:.06,map:new T.CanvasTexture(dc),transparent:true,depthWrite:false,opacity:.7}));
+ sc.add(pts);
+
+ const st={x:1.9,y:0,s:1.05},tg={x:1.9,y:0,s:1.05};
+ const liqCol=new T.Color(0xe4cf88),liqTo=new T.Color(0xe4cf88);
+ let spin=0;
+ function setPerfume(i){const p=PF[i];liqTo.set(p[2]);spin+=Math.PI*2;
+  setTimeout(()=>drawLabel(p),RM?0:380)}
+ drawLabel(PF[0]);liqTo.set(PF[0][2]);liqCol.copy(liqTo);
+ function size(){const w=innerWidth,h=innerHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+ size();addEventListener('resize',size);
+ const clk=new T.Clock();
+ let rx=0,ry=0,sp=0;
+ function frame(){
+  const t=RM?0:clk.getElapsedTime();
+  st.x+=(tg.x-st.x)*.045;st.y+=(tg.y-st.y)*.045;st.s+=(tg.s-st.s)*.045;
+  const fl=Math.sin(t*1.1)*.07;
+  bottle.position.set(st.x,st.y+fl,0);bottle.scale.setScalar(st.s);
+  sp+=(spin-sp)*.05;
+  ry+=((RM?0:Math.sin(t*.35)*.5+scrollY*.0018)+sp+mx*.45-ry)*.06;rx+=(-my*.12-rx)*.05;
+  bottle.rotation.set(rx,ry,Math.sin(t*.6)*.03);
+  shadow.position.set(st.x,st.y-1.48*st.s,0);shadow.scale.setScalar(st.s*(1-fl*.8));
+  liqCol.lerp(liqTo,.06);liqMat.color.copy(liqCol);
+  if(!RM){
+   const a=pg.attributes.position.array;
+   for(let i=0;i<N;i++){a[i*3+1]+=spd[i];a[i*3]+=Math.sin(t*.5+ph[i])*.0018;if(a[i*3+1]>5.6)a[i*3+1]=-5.6}
+   pg.attributes.position.needsUpdate=true;
+  }
+  pts.rotation.y+=(mx*.12-pts.rotation.y)*.03;pts.rotation.x+=(my*.06-pts.rotation.x)*.03;
+  r.render(sc,cam);requestAnimationFrame(frame);
+ }
+ frame();
+ gl={tg,setPerfume};
+}
+
+/* ---------- position du flacon selon la section ---------- */
+function bPos(sec){const p=sec.dataset.b.split('|');return (innerWidth<800?p[1]:p[0]).split(',').map(Number)}
+function setT(sec){lastSec=sec;if(!gl)return;const v=bPos(sec);gl.tg.x=v[0];gl.tg.y=v[1];gl.tg.s=v[2]}
+function initBottleTargets(){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setT(e.target)}),{rootMargin:'-49% 0px -49% 0px'});
+ $$('[data-b]').forEach(s=>io.observe(s));
+ setT($('#hero'));
+ addEventListener('resize',()=>lastSec&&setT(lastSec));
+ const pr=$('#prog');
+ const upd=()=>{const m=document.documentElement.scrollHeight-innerHeight;pr.style.transform=`scaleX(${m>0?scrollY/m:0})`};
+ addEventListener('scroll',upd,{passive:true});upd();
+}
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1},{passive:true});
+
+/* ---------- animations au scroll ---------- */
+function intro(){
+ if(!window.gsap||RM||H.classList.contains('static'))return;
+ gsap.timeline({delay:.5})
+  .to('#hero .line>span',{yPercent:0,duration:1.6,ease:'expo.out',stagger:.14})
+  .to('#hero [data-in]',{opacity:1,y:0,duration:1.2,ease:'power3.out',stagger:.12},'-=1.1');
+}
+function initMotion(){
+ if(!window.gsap||!window.ScrollTrigger||RM){H.classList.add('static');return}
+ gsap.registerPlugin(ScrollTrigger);
+ if(window.Lenis){
+  lenis=new Lenis({lerp:.085,wheelMultiplier:.9});
+  lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  lenis.stop();
+ }
+ $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const el=$(a.getAttribute('href'));if(!el)return;e.preventDefault();lenis?lenis.scrollTo(el,{duration:1.8}):el.scrollIntoView({behavior:'smooth'})}));
+
+ gsap.set('#hero .line>span',{yPercent:115});
+ gsap.set('#hero [data-in]',{opacity:0,y:24});
+
+ gsap.to('#maniText .w',{opacity:1,stagger:.06,ease:'none',scrollTrigger:{trigger:'#mani',start:'top 30%',end:'bottom 85%',scrub:.6}});
+
+ const track=$('#track');
+ const dist=()=>Math.max(0,track.scrollWidth-innerWidth);
+ const hz=gsap.to(track,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#piliers',start:'top top',end:()=>'+='+dist(),pin:true,scrub:1,invalidateOnRefresh:true}});
+ $$('.pan .big').forEach(b=>gsap.from(b,{xPercent:25,opacity:0,ease:'none',scrollTrigger:{trigger:b.parentElement,containerAnimation:hz,start:'left 90%',end:'left 40%',scrub:true}}));
+
+ gsap.from('.pf',{opacity:0,y:30,duration:1,ease:'power3.out',stagger:.1,scrollTrigger:{trigger:'#pfList',start:'top 80%'}});
+
+ $$('[data-rv]').forEach(el=>gsap.from(el,{opacity:0,y:40,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+ addEventListener('load',()=>ScrollTrigger.refresh());
+}
+
+/* ---------- boutons magnétiques ---------- */
+function initMagnet(){
+ if(touch||RM)return;
+ $$('.mag').forEach(el=>{
+  el.addEventListener('mousemove',e=>{const b=el.getBoundingClientRect();const dx=e.clientX-b.left-b.width/2,dy=e.clientY-b.top-b.height/2;el.style.transform=`translate(${dx*.28}px,${dy*.4}px)`});
+  el.addEventListener('mouseleave',()=>el.style.transform='');
+ });
+}
+}
+</script>
+</body>
+</html>
